@@ -69,5 +69,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/matvey-web1/devops-kt3:latest
+            ghcr.io/matvey-web1/devops-kt3:${{ github.sha }}
