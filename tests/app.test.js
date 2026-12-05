@@ -2,7 +2,7 @@ const request = require('supertest');
 const app = require('../src/app');
 
 describe('KT3 App routes', () => {
-  test('GET / returns "KT3 App"', async () => {
+  test('GET / returns "WRONG"', async () => {
     const res = await request(app).get('/');
     expect(res.status).toBe(200);
     expect(res.text).toBe('KT3 App');
